@@ -5,7 +5,6 @@ body {
   margin: 0;
 }
 
-/* Header */
 header {
   background-color: #45c75f;
   color: black;
@@ -15,11 +14,17 @@ header {
   justify-content: space-between;
   align-items: center;
   position: sticky;
-  top: 1px;
+  top: 0;
+  z-index: 100;
 }
+
 header h1 {
   margin: 1px;
   font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+header a {
+  color: black;
+  text-decoration: none;
 }
 
 .navegacion {
@@ -30,67 +35,69 @@ header h1 {
   font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
     "Lucida Sans", Arial, sans-serif;
   padding: 10px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
 }
+
 .navegacion:hover {
   text-decoration: underline;
   background-color: #b8e9a6;
   color: black;
-  border-radius: 10px;
-  padding: 10px;
 }
+
 .navegacion:active {
   position: relative;
   bottom: 3px;
 }
-@media (max-width: 600px) {
-  nav {
-    width: 100%;
-    text-align: center;
-  }
-  .navegacion a {
-    display: flex;
-    margin: 10px;
-  }
-  .navegacion:hover {
-    padding: 4px;
-  }
-}
-/*Hero - (sección importante)*/
+
 .hero {
   background-color: #a5e79a;
   color: black;
-  padding: 50px;
+  padding: 50px 20px;
   text-align: center;
 }
+
 .eslogan {
-  font-size: xx-large;
+  font-size: 2rem;
   font-weight: bold;
   color: black;
-  margin: 10px;
+  margin: 10px 0;
   font-style: oblique;
 }
 
-/* Sección */
 .seccion {
-  padding: 10px;
+  padding: 20px 10px;
 }
+
 .seccion h2 {
   text-align: center;
   color: #4cbe65;
-  font-size: xx-large;
+  font-size: 2rem;
   text-decoration: underline;
+  margin-bottom: 1rem;
 }
+
 .listaTalleres {
   text-align: center;
   margin: auto;
-  font-size: large;
+  font-size: 1.1rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
 }
+
 .listaTalleres img {
   width: 30%;
+  max-width: 200px;
+  height: auto;
+  border-radius: 10px;
 }
+
 .taller p {
   color: black;
-  margin: 20px 20% 0 20%;
+  margin: 20px 10%;
+  line-height: 1.5;
 }
 
 footer {
@@ -98,4 +105,56 @@ footer {
   color: white;
   text-align: center;
   padding: 20px;
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .navegacion {
+    margin: 5px 0;
+  }
+
+  .hero {
+    padding: 40px 15px;
+  }
+
+  .eslogan {
+    font-size: 1.8rem;
+  }
+
+  .listaTalleres {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .listaTalleres img {
+    width: 60%;
+  }
+
+  .taller p {
+    margin: 15px 5%;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 30px 10px;
+  }
+
+  .eslogan {
+    font-size: 1.5rem;
+  }
+
+  .listaTalleres img {
+    width: 80%;
+  }
+
+  .taller p {
+    margin: 10px 5%;
+  }
 }

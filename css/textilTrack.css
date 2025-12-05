@@ -1,0 +1,172 @@
+body {
+  background-color: #d7f2ba;
+  color: black;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  margin: 0;
+}
+
+header {
+  background-color: #45c75f;
+  color: black;
+  padding: 10px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  margin: 1px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+header a {
+  color: black;
+  text-decoration: none;
+}
+
+.navegacion {
+  color: white;
+  text-decoration: none;
+  margin-left: 10px;
+  font-weight: bold;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+  padding: 10px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.navegacion:hover {
+  text-decoration: underline;
+  background-color: #b8e9a6;
+  color: black;
+}
+
+.navegacion:active {
+  position: relative;
+  bottom: 3px;
+}
+
+.main-track {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 70px 0 0 0;
+  min-height: calc(100vh - 70px);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 0 1rem;
+}
+
+.track-section {
+  border-radius: 10px;
+  background-color: #a5e79a;
+  max-width: 600px;
+  width: 100%;
+  padding: 2rem;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.input-group label,
+.input-group p {
+  font-weight: lighter;
+  text-align: left;
+}
+
+.input-group input[type="text"],
+.input-group input[type="number"],
+.input-group input[type="email"],
+.input-group input[type="password"] {
+  border: none;
+  padding: 1rem;
+  border-radius: 10px;
+  background-color: #cbf5c4;
+  font-style: oblique;
+  width: 100%;
+  box-sizing: border-box;
+  transition: all 0.2s ease;
+}
+
+.input-group input:hover {
+  background-color: #d7f2ba;
+  position: relative;
+  top: 1px;
+}
+
+.radio-lab {
+  color: black;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.btn-send {
+  width: 50%;
+  font-weight: bold;
+  padding: 0.7rem;
+  border-radius: 10px;
+  margin: 10px auto;
+  display: block;
+  background-color: #cbf5c4;
+  box-shadow: 10px 5px #78f390;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-send:hover {
+  cursor: pointer;
+  background-color: #d7f2ba;
+  box-shadow: 10px 5px #45c75f;
+}
+
+.btn-send:active {
+  position: relative;
+  top: 5px;
+  box-shadow: 10px 5px #45c75f;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .navegacion {
+    margin: 5px 0;
+  }
+
+  .main-track {
+    padding: 0 1rem;
+  }
+
+  .btn-send {
+    width: 80%;
+  }
+}
+
+@media (max-width: 480px) {
+  .track-section {
+    padding: 1.5rem;
+  }
+
+  .input-group input[type="text"],
+  .input-group input[type="number"],
+  .input-group input[type="email"],
+  .input-group input[type="password"] {
+    padding: 0.8rem;
+  }
+
+  .btn-send {
+    padding: 0.6rem;
+    font-size: 0.9rem;
+  }
+}

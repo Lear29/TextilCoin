@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Textil Track</title>
+    <link rel="stylesheet" href="css/textilTrack.css" />
+  </head>
+  <body>
+    <header>
+      <a href="index.html"><h1>TextilCoin</h1></a>
+
+      <nav>
+        <a href="#" class="navegacion">Inicio</a>
+        <a href="#" class="navegacion">Talleres</a>
+        <a href="#" class="navegacion">Quiénes somos</a>
+        <a href="#" class="navegacion">Contacto</a>
+        <a href="textilTrack.html" class="navegacion">TextilTrack</a>
+      </nav>
+    </header>
+    <main class="main-track">
+      <section class="track-section">
+        <h2>TextilTrack</h2>
+
+        <form action="#">
+          <div class="input-group">
+            <label for="consulta">Fecha de consulta</label>
+            <input type="date" name="fechaConsulta" id="consulta" />
+          </div>
+
+          <div class="input-group">
+            <p>Tipo de consulta</p>
+            <label for="tipoConsulta" class="radio-lab"
+              ><input type="radio" name="tipo" />Duda
+            </label>
+            <label for="tipoConsulta" class="radio-lab"
+              ><input type="radio" name="tipo" />Sugerencia</label
+            >
+            <label for="tipoConsulta" class="radio-lab"
+              ><input type="radio" name="tipo" />Reclamación</label
+            >
+          </div>
+
+          <div class="input-group">
+            <label for="correo">Canal de entrada</label>
+            <input
+              type="email"
+              name="correo-elec"
+              id="correo"
+              placeholder="Email"
+              required
+            />
+          </div>
+
+          <div class="input-group">
+            <label for="responsable">Responsable asignado</label>
+            <input
+              type="text"
+              name="resposable-assig"
+              id="responsable"
+              placeholder="Nombre responsable"
+              required
+            />
+          </div>
+
+          <div class="input-group">
+            <p>Estado</p>
+            <label for="estado" class="radio-lab"
+              ><input type="radio" name="estado" />Pendiente</label
+            >
+            <label for="tipoConsulta" class="radio-lab"
+              ><input type="radio" name="estado" />En proceso</label
+            >
+            <label for="tipoConsulta" class="radio-lab"
+              ><input type="radio" name="estado" />Resuelta</label
+            >
+          </div>
+
+          <button class="btn-send">Enviar</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
